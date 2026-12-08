@@ -1,2 +1,14 @@
-# bpr217-odev1-250053436
-BPR 217 Nesne Yönelimli Programlama 1. Ödev
+# BPR 217 Ödev 1 Sınıflar, Nesneler ve Kapsülleme
+Ders Kodu: BPR 217
+Ders Adı: Nesne Yönelimli Programlama
+Dönem: 2026-2027 Güz
+Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+Ödev No: 1
+Ödev Adı: Sınıflar, Nesneler ve Kapsülleme
+Öğrenci Adı Soyadı: Ramazan Faruk Türkeli
+Öğrenci No: 250053436
+Program: Bilgisayar Programcılığı
+GitHub Kullanıcı Adı: ramazanturkeli
+GitHub Repo Linki: https://github.com/ramazanturkeli/bpr217-odev1-250053436
+
+Projeyi IntelliJ IDEA ile açıp src klasöründeki Main.java dosyasını çalıştırabilirsiniz.
